@@ -13,7 +13,9 @@ data/samples/*.mp4
 data/samples/*.mov
 data/samples/*.mkv
 data/frames/
+data/frames_real/
 data/vectors/
+data/qdrant_local/
 
 # 系统文件
 .DS_Store
