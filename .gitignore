@@ -15,6 +15,7 @@ data/samples/*.mkv
 data/frames/
 data/frames_real/
 data/frames_pipeline/
+data/frames_segment/
 data/vectors/
 data/qdrant_local/
 data/processed.json
